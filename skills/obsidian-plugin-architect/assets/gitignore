@@ -1,0 +1,8 @@
+node_modules/
+data.json
+.env
+.env.*
+!.env.example
+*.local
+main.js
+.DS_Store
